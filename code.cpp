@@ -45,6 +45,17 @@
     }
 
   // Commit 1, and 2
+  // Square pattern
+    // int pattern1;
+    // cin >> pattern1;
+    // for (int i=1; i<=pattern1; i++) {
+    //     for (int j=1; j <= pattern1; j++){
+    //         cout << j << " ";
+    //     }
+    //     cout << "\n";
+    // }
+
+  return 0
     
     
   
