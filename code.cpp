@@ -55,15 +55,26 @@
     //     cout << "\n";
     // }
 
-  int starNum;
-    cin >> starNum;
+  // int starNum;
+  //   cin >> starNum;
     
-    for(int i=1; i<=starNum; i++){
-        for (int j=1; j<=starNum; j++) {
-            cout << "*";
+  //   for(int i=1; i<=starNum; i++){
+  //       for (int j=1; j<=starNum; j++) {
+  //           cout << "*";
+  //       }
+  //       cout << "\n";
+  //   }
+
+  int squareNum;
+    cin >> squareNum;
+    int squareNumbers = 1;
+    for (int i=0; i<squareNum; i++) {
+        for(int j=0; j<squareNum; j++) {
+            cout << squareNumbers;
+            squareNumbers++;
         }
         cout << "\n";
-    }
+    } 
 
   return 0
     
