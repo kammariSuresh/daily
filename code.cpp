@@ -83,6 +83,8 @@
   //three
   //four
   //five
+
+  // sum of factorial of n!
   // int num = 1;
   //   for (int i=1; i<=n; i++) {
   //       num = num * i;
@@ -97,6 +99,19 @@
   //      cout << factorialNumber;
   //  }
   //  mainFunction();
+
+
+  // Calulate sum of digits of a number 
+  int num;
+  cin>>num;
+  int digitSum =0;
+  while (num >0) {
+    int lastDigit = num % 10;
+    digitSum += lastDigit;
+    num = num / 10;
+  }
+  cout << digitSum;
+   
   return 0
     
     
