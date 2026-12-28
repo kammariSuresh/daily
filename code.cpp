@@ -83,6 +83,20 @@
   //three
   //four
   //five
+  // int num = 1;
+  //   for (int i=1; i<=n; i++) {
+  //       num = num * i;
+  //   }
+  //      return num;
+  //  }
+   
+  //  int mainFunction() {
+  //      int n;
+  //      cin >> n;
+  //      int factorialNumber = factorialOfN(n);
+  //      cout << factorialNumber;
+  //  }
+  //  mainFunction();
   return 0
     
     
