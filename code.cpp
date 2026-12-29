@@ -1,6 +1,16 @@
 #include <iostream>
  using namespace std;
 
+//Binomial factors 
+// int factorialOfNum(int n) {
+        
+//         int factorialNum=1;
+//         for (int i=1; i <= n; i++) {
+//             factorialNum *= i;
+//         }
+//         return factorialNum;
+// }
+
  int main() {
     
     // int marks;
@@ -65,16 +75,16 @@
   //       cout << "\n";
   //   }
 
-  int squareNum;
-    cin >> squareNum;
-    int squareNumbers = 1;
-    for (int i=0; i<squareNum; i++) {
-        for(int j=0; j<squareNum; j++) {
-            cout << squareNumbers;
-            squareNumbers++;
-        }
-        cout << "\n";
-    } 
+  // int squareNum;
+  //   cin >> squareNum;
+  //   int squareNumbers = 1;
+  //   for (int i=0; i<squareNum; i++) {
+  //       for(int j=0; j<squareNum; j++) {
+  //           cout << squareNumbers;
+  //           squareNumbers++;
+  //       }
+  //       cout << "\n";
+  //   } 
 
   //comment 1
   // chapter 5 sum of number using functions
@@ -102,15 +112,39 @@
 
 
   // Calulate sum of digits of a number 
-  int num;
-  cin>>num;
-  int digitSum =0;
-  while (num >0) {
-    int lastDigit = num % 10;
-    digitSum += lastDigit;
-    num = num / 10;
-  }
-  cout << digitSum;
+  // int num;
+  // cin>>num;
+  // int digitSum =0;
+  // while (num >0) {
+  //   int lastDigit = num % 10;
+  //   digitSum += lastDigit;
+  //   num = num / 10;
+  // }
+  // cout << digitSum;
+
+  //sum of digits of numbers
+    // int num; // 145
+    // cin >> num;
+    // int sumOfNum=0;
+    // for (int i=0; num > 0; i++) {
+    //     int lastDigit = num % 10;
+    //     num = num / 10;
+    //     sumOfNum += lastDigit;
+        
+    // }
+    // cout << sumOfNum;
+    
+    //Binomial factors 
+    // int n;
+    // cin >> n;
+    // int r;
+    // cin >> r;
+    
+    // int nFactorial = factorialOfNum(n);
+    // int rFactorial = factorialOfNum(r);
+    // int nrFactorial = factorialOfNum(n-r);
+    
+    // cout << nFactorial / (rFactorial*nrFactorial);
    
   return 0
     
