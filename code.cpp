@@ -145,6 +145,75 @@
     // int nrFactorial = factorialOfNum(n-r);
     
     // cout << nFactorial / (rFactorial*nrFactorial);
+
+  // WAF to check if a number is a prime or not
+    // int pNum;
+    // cin >> pNum;
+    // bool isPrime = true;
+    // for (int i=2; i<pNum; i++) {
+        
+    //     if (pNum % i == 0) {
+    //         isPrime = false;
+    //         break;
+    //     }
+    // }
+    
+    // isPrime ? cout << "It's A Prime Number" : cout << "It's Not A Prime Number";
+    
+    // WAF to print all the prime numbers form 2 to n
+    
+    // 1
+    
+    // int nNumbers;
+    // cin >> nNumbers;
+    // for (int i=2; i<=nNumbers; i++){
+    //     bool isPrime = true;
+    //     for (int j=2; j<i; j++) {
+    //         if (i %j == 0){
+    //             isPrime = false;
+    //             break;
+    //         }
+    //     }
+    //     isPrime ? cout << i : cout << "";
+        
+    // }
+    
+    // 2
+    
+    // int nNumbers;
+    // cin >> nNumbers;
+
+    // for (int i = 2; i <= nNumbers; i++) {
+    //     bool isPrime = true;
+    //     for (int j = 2; j * j <= i; j++) {
+    //         if (i % j == 0) {
+    //             isPrime = false;
+    //             break;
+    //         }
+    //     }
+    //     if (isPrime) {
+    //         cout << i << " ";
+    //     }
+    // }
+    
+    // WAF to print nth fiboncci;
+    
+    // int nthnumber;
+    // cin >> nthnumber;
+    
+    // int prev2 = 0, prev1 = 1;
+    // for (int i=2; i <= nthnumber; i++) {
+    //     if (nthnumber <= 1) {
+    //         cout << nthnumber;
+    //         break;
+    //     }
+    //     int currNumber = prev2 + prev1;
+    //     prev2 = prev1;
+    //     prev1 = currNumber;
+        
+        
+    // }
+    // cout << prev1;
    
   return 0
     
