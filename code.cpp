@@ -47,12 +47,12 @@
     // }
     
     
-    int num;
-    cin >> num;
+   //  int num;
+   //  cin >> num;
     
-    for (int i=1;i<=num; i++){
-        cout << i;
-    }
+   //  for (int i=1;i<=num; i++){
+   //      cout << i;
+   //  }
 
   // Commit 1, and 2
   // Square pattern
@@ -216,20 +216,20 @@
     // cout << prev1;
 
   // Converting decimal number to binary number 50 to 110010
-  // int biNum;
-  //   cin >> biNum;
-  //   int ans = 0;
-  //   int powerN = 1;
-  //   for (int i = 1; biNum > 0;i++) {
-  //       int rem =  biNum % 2;
-  //       biNum = biNum / 2;
-  //       ans += (rem * powerN);
-  //       powerN = powerN * 10;
+  int biNum;
+    cin >> biNum;
+    int ans = 0;
+    int powerN = 1;
+    for (int i = 1; biNum > 0;i++) {
+        int rem =  biNum % 2;
+        biNum = biNum / 2;
+        ans += (rem * powerN);
+        powerN = powerN * 10;
         
-  //   }
-  //   cout << ans;
+    }
+    cout << ans;
    
-  return 0
+  return 0;
     
     
   
