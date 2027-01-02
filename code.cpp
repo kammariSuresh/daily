@@ -216,18 +216,18 @@
     // cout << prev1;
 
   // Converting decimal number to binary number 50 to 110010
-  int biNum;
-    cin >> biNum;
-    int ans = 0;
-    int powerN = 1;
-    for (int i = 1; biNum > 0;i++) {
-        int rem =  biNum % 2;
-        biNum = biNum / 2;
-        ans += (rem * powerN);
-        powerN = powerN * 10;
+  // int biNum;
+  //   cin >> biNum;
+  //   int ans = 0;
+  //   int powerN = 1;
+  //   for (int i = 1; biNum > 0;i++) {
+  //       int rem =  biNum % 2;
+  //       biNum = biNum / 2;
+  //       ans += (rem * powerN);
+  //       powerN = powerN * 10;
         
-    }
-    cout << ans;
+  //   }
+  //   cout << ans;
    
   return 0;
     
